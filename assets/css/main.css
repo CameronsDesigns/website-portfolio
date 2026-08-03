@@ -2208,6 +2208,23 @@ input, select, textarea {
 				border-radius: 0;
 			}
 
+.large-image {
+	width: 100%;
+	max-width: 2000px;
+	margin: 0 auto 2em auto;
+	display: block;
+}
+
+.features .image img,
+.image.fit img {
+	transition: transform 0.3s ease;
+}
+
+.features .image:hover img,
+.image.fit:hover img {
+	transform: scale(1.03);
+}
+
 /* List */
 
 	ol {
@@ -3312,5 +3329,25 @@ input, select, textarea {
 			.button {
 				padding: 0;
 			}
+
+		/* Remove all project separators */
+		.features article + article {
+			border-top: none;
+		}
+
+		/* Individual project pages */
+
+		.project-content section {
+			margin-bottom: 4em;
+		}
+
+		.project-content .image.fit {
+			margin-bottom: 2em;
+		}
+
+		.project-content h3 {
+			margin-bottom: 1em;
+		}
+
 
 	}
