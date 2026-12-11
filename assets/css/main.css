@@ -133,12 +133,12 @@ input, select, textarea {
 		margin: 0 0 2.25em 0;
 	}
 
-	h1, h2, h3, h4, h5, h6 {
-		color: #777;
-		font-weight: 700;
-		line-height: 1em;
-		margin: 0 0 0.5625em 0;
-	}
+h1, h2, h3, h4, h5, h6 {
+	color: #00124f;
+	font-weight: 700;
+	line-height: 1em;
+	margin: 0 0 0.5625em 0;
+}
 
 		h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
 			border: 0;
@@ -1784,10 +1784,10 @@ input, select, textarea {
 		line-height: 1.5em;
 	}
 
-	header.major h2 {
-		color: #4acaa8;
-		font-size: 3.5em;
-	}
+header.major h2 {
+	color: #00124f;
+	font-size: 3.5em;
+}
 
 		header.major h2 + p {
 			color: #777;
