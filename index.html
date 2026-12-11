@@ -110,21 +110,23 @@
 									</article>
 								</a>
 								<article>
-									<a href="#" class="image"><img src="images/Render2.png" alt="" /></a>
+									<a href="images/Render2.png" class="image glightbox" data-gallery="pub-environment"><img src="images/Render2.png" alt="3D Medieval Pub Environment" /></a>
+									<a href="images/Render1.png" class="glightbox" data-gallery="pub-environment" hidden></a>
+									<a href="images/Render3.png" class="glightbox" data-gallery="pub-environment" hidden></a>
 									<div class="inner">
 										<h4>3D Medieval Pub Environment</h4>
 										<p>Designed and modelled a detailed 3D environment, focusing on composition, lighting, and optimisation for real-time rendering.</p>
 									</div>
 								</article>
 								<article>
-									<a href="#" class="image"><img src="images/interactivemanual.png" alt="" /></a>
+									<a href="images/interactivemanual.png" class="image glightbox"><img src="images/interactivemanual.png" alt="Super Mario Bros. 3 Interactive Game Manual" /></a>
 									<div class="inner">
 										<h4>Super Mario Bros. 3 Interactive Game Manual</h4>
 										<p>Designed an interactive instruction manual that combined visual communication, typography, and user-centred design to improve accessibility.</p>
 									</div>
 								</article>
 								<article>
-									<a href="#" class="image"><img src="images/aliens.png" alt="" /></a>
+									<a href="images/aliens-reveal.png" class="image glightbox"><img src="images/aliens.png" alt="Aliens Infographic Design" /></a>
 									<div class="inner">
 										<h4>Aliens Infographic Design</h4>
 										<p>Produced an infographic that transformed complex information into a clear, engaging visual format using layout and hierarchy.</p>
@@ -184,6 +186,11 @@
 				<script src="assets/js/util.js"></script>
 				<script src="assets/js/main.js"></script>
 				<script src="assets/js/glightbox.min.js"></script>
+				<script>
+					const lightbox = GLightbox({
+						selector: '.glightbox'
+					});
+				</script>
 
 </body>
 </html>
