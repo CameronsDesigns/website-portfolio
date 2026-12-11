@@ -2218,19 +2218,19 @@ header.major h2 {
 .logo-row {
 	display: flex;
 	align-items: center;
-	justify-content: space-between;
+	justify-content: flex-start;
 	flex-wrap: wrap;
-	gap: 2em;
+	gap: 1.5em;
 	margin-top: 2em;
 }
 
 .logo-row img {
 	display: block;
-	flex: 1 1 100px;
-	width: 100%;
-	max-width: 150px;
+	flex: 0 1 150px;
+	width: 150px;
+	max-width: 100%;
 	height: auto;
-	margin: 0 auto;
+	object-fit: contain;
 }
 
 .features .image img,
