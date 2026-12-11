@@ -133,12 +133,12 @@ input, select, textarea {
 		margin: 0 0 2.25em 0;
 	}
 
-h1, h2, h3, h4, h5, h6 {
-	color: #00124f;
-	font-weight: 700;
-	line-height: 1em;
-	margin: 0 0 0.5625em 0;
-}
+	h1, h2, h3, h4, h5, h6 {
+		color: #00124f;
+		font-weight: 700;
+		line-height: 1em;
+		margin: 0 0 0.5625em 0;
+	}
 
 		h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
 			border: 0;
@@ -2215,6 +2215,24 @@ header.major h2 {
 	display: block;
 }
 
+.logo-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 2em;
+	margin-top: 2em;
+}
+
+.logo-row img {
+	display: block;
+	flex: 1 1 100px;
+	width: 100%;
+	max-width: 150px;
+	height: auto;
+	margin: 0 auto;
+}
+
 .features .image img,
 .image.fit img {
 	transition: transform 0.3s ease;
@@ -2846,7 +2864,7 @@ header.major h2 {
 	}
 
 		#main > section > .container {
-			padding: 6em 0 4em 0;
+			padding: 2em 0 1em 0;
 		}
 
 		#main > section:first-child {
